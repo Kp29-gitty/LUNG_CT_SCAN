@@ -1,0 +1,67 @@
+[
+    {
+        "id": "7e2333df96334e4ebe9ec4df48240a12",
+        "filename": "6.jpg",
+        "prediction": "NORMAL",
+        "confidence": 100.0,
+        "abnormal_probability": 0.0,
+        "normal_probability": 100.0,
+        "original_url": "http://127.0.0.1:8000/results/original_7e2333df96334e4ebe9ec4df48240a12.jpg",
+        "image_url": "http://127.0.0.1:8000/results/original_7e2333df96334e4ebe9ec4df48240a12.jpg",
+        "heatmap_url": "http://127.0.0.1:8000/results/heatmap_7e2333df96334e4ebe9ec4df48240a12.jpg",
+        "timestamp": "30 Oct 2026, 10:28 AM",
+        "report_url": "http://127.0.0.1:8000/results/lung_scan_batch_report_11d43c74ba78435a813bb157afe94d3b.pdf"
+    },
+    {
+        "id": "09d61cb12f3e4f86b6fee6a3b8ccaa15",
+        "filename": "8.jpg",
+        "prediction": "NORMAL",
+        "confidence": 100.0,
+        "abnormal_probability": 0.0,
+        "normal_probability": 100.0,
+        "original_url": "http://127.0.0.1:8000/results/original_09d61cb12f3e4f86b6fee6a3b8ccaa15.jpg",
+        "image_url": "http://127.0.0.1:8000/results/original_09d61cb12f3e4f86b6fee6a3b8ccaa15.jpg",
+        "heatmap_url": "http://127.0.0.1:8000/results/heatmap_09d61cb12f3e4f86b6fee6a3b8ccaa15.jpg",
+        "timestamp": "30 Oct 2026, 10:28 AM",
+        "report_url": "http://127.0.0.1:8000/results/lung_scan_batch_report_11d43c74ba78435a813bb157afe94d3b.pdf"
+    },
+    {
+        "id": "e9ce44002ab94bd68b38ef2b11d331d0",
+        "filename": "11.jpg",
+        "prediction": "ABNORMAL",
+        "confidence": 98.27,
+        "abnormal_probability": 98.27,
+        "normal_probability": 1.73,
+        "original_url": "http://127.0.0.1:8000/results/original_e9ce44002ab94bd68b38ef2b11d331d0.jpg",
+        "image_url": "http://127.0.0.1:8000/results/original_e9ce44002ab94bd68b38ef2b11d331d0.jpg",
+        "heatmap_url": "http://127.0.0.1:8000/results/heatmap_e9ce44002ab94bd68b38ef2b11d331d0.jpg",
+        "timestamp": "30 Oct 2026, 10:28 AM",
+        "report_url": "http://127.0.0.1:8000/results/lung_scan_batch_report_11d43c74ba78435a813bb157afe94d3b.pdf"
+    },
+    {
+        "id": "ed2b5989e0c943d2b36883227d2001eb",
+        "filename": "39.jpg",
+        "prediction": "ABNORMAL",
+        "confidence": 100.0,
+        "abnormal_probability": 100.0,
+        "normal_probability": 0.0,
+        "original_url": "http://127.0.0.1:8000/results/original_ed2b5989e0c943d2b36883227d2001eb.jpg",
+        "image_url": "http://127.0.0.1:8000/results/original_ed2b5989e0c943d2b36883227d2001eb.jpg",
+        "heatmap_url": "http://127.0.0.1:8000/results/heatmap_ed2b5989e0c943d2b36883227d2001eb.jpg",
+        "timestamp": "30 Oct 2026, 10:28 AM",
+        "report_url": "http://127.0.0.1:8000/results/lung_scan_batch_report_11d43c74ba78435a813bb157afe94d3b.pdf"
+    },
+    {
+        "id": "60cd1c93f38b4e0db9a72f218b09cccb",
+        "filename": "41.jpg",
+        "prediction": "ABNORMAL",
+        "confidence": 100.0,
+        "abnormal_probability": 100.0,
+        "normal_probability": 0.0,
+        "original_url": "http://127.0.0.1:8000/results/original_60cd1c93f38b4e0db9a72f218b09cccb.jpg",
+        "image_url": "http://127.0.0.1:8000/results/original_60cd1c93f38b4e0db9a72f218b09cccb.jpg",
+        "heatmap_url": "http://127.0.0.1:8000/results/heatmap_60cd1c93f38b4e0db9a72f218b09cccb.jpg",
+        "timestamp": "30 Oct 2026, 10:28 AM",
+        "report_url": "http://127.0.0.1:8000/results/lung_scan_batch_report_11d43c74ba78435a813bb157afe94d3b.pdf"
+    }
+]
